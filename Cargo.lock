@@ -238,7 +238,7 @@ checksum = "a0cd0bd35a28836d528d2b58ad499bc3c5641d59379421b1be9eeb0c2f2b912a"
 dependencies = [
  "base64",
  "blowfish",
- "getrandom 0.4.4",
+ "getrandom 0.4.3",
  "subtle",
  "zeroize",
 ]
@@ -593,7 +593,7 @@ version = "0.2.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "ce6e4c961d6cd6c9a86db418387425e8bdeaf05b3c8bc1411e6dca4c252f1453"
 dependencies = [
- "getrandom 0.4.4",
+ "getrandom 0.4.3",
  "hybrid-array",
  "rand_core 0.10.1",
 ]
@@ -847,13 +847,13 @@ dependencies = [
 
 [[package]]
 name = "getrandom"
-version = "0.4.4"
+version = "0.4.3"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "5f75376cdd048a779756122d303fbc591883b726d51683b0d6f681990d188f3f"
+checksum = "300e883d756b2e4ec94e02791f39b04b522276138852cfc41d9fb7e904106099"
 dependencies = [
  "cfg-if",
  "libc",
- "r-efi 7.2.0",
+ "r-efi 6.0.0",
  "rand_core 0.10.1",
 ]
 
@@ -1266,7 +1266,7 @@ checksum = "3bd1574e617a9a6c1f8f8181bd7e841e1f20e4277607ef28945765188d6284d4"
 name = "jeffersongoncalves-laravel-rust-whatsapp"
 version = "0.1.0"
 dependencies = [
- "getrandom 0.3.4",
+ "getrandom 0.4.3",
  "laravel-rust",
  "serde_json",
  "tokio",
@@ -1453,7 +1453,7 @@ dependencies = [
  "console",
  "cookie",
  "futures-util",
- "getrandom 0.4.4",
+ "getrandom 0.4.3",
  "hex",
  "hmac",
  "http",
@@ -1511,7 +1511,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "b798ef2f522849597d97cd1e9a981fa8de61f35bcce22aaa191f8b5a687b58de"
 dependencies = [
  "futures-util",
- "getrandom 0.4.4",
+ "getrandom 0.4.3",
  "hex",
  "http",
  "jiff 1.1.1",
@@ -1596,7 +1596,7 @@ dependencies = [
  "deunicode",
  "dotenvy",
  "futures-util",
- "getrandom 0.4.4",
+ "getrandom 0.4.3",
  "hex",
  "hmac",
  "http",
@@ -1633,7 +1633,7 @@ dependencies = [
  "base64",
  "bigdecimal",
  "futures-util",
- "getrandom 0.4.4",
+ "getrandom 0.4.3",
  "hex",
  "http",
  "inventory",
@@ -1723,7 +1723,7 @@ dependencies = [
  "deunicode",
  "email_address",
  "futures-util",
- "getrandom 0.4.4",
+ "getrandom 0.4.3",
  "hex",
  "hmac",
  "http",
@@ -2329,9 +2329,9 @@ checksum = "69cdb34c158ceb288df11e18b4bd39de994f6657d83847bdffdbd7f346754b0f"
 
 [[package]]
 name = "r-efi"
-version = "7.2.0"
+version = "6.0.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "985ede7b27e96936c369ba18787c9178af0ef38d130792fc88e936242a7071c4"
+checksum = "f8dcc9c7d52a811697d2151c701e0d08956f92b0e24136cf4cf27b57a6a0d9bf"
 
 [[package]]
 name = "rand"
@@ -2878,7 +2878,7 @@ source = "registry+https://github.com/rust-lang/crates.io-index"
 checksum = "32497e9a4c7b38532efcdebeef879707aa9f794296a4f0244f6f69e9bc8574bd"
 dependencies = [
  "fastrand",
- "getrandom 0.4.4",
+ "getrandom 0.4.3",
  "once_cell",
  "rustix",
  "windows-sys 0.61.2",
