@@ -2,6 +2,10 @@
 
 # Laravel Rust WhatsApp
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-whatsapp?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-whatsapp/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-whatsapp/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-whatsapp/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-whatsapp?style=flat-square)](LICENSE.md)
+
 WhatsApp messages from a [Laravel for Rust](https://laravel.com/rust/docs) app through the [Evolution API](https://doc.evolution-api.com), and one-time sign-in codes sent there: the code is hashed in the session, expires, and is single use, and sends are rate limited.
 
 It replaces wallacemartinss/filament-whatsapp-conector (the Evolution API client) and the code logic of [filament-multifactor-whatsapp](https://github.com/jeffersongoncalves/filament-multifactor-whatsapp). Same design as [laravel-go-whatsapp](https://github.com/jeffersongoncalves/laravel-go-whatsapp).
