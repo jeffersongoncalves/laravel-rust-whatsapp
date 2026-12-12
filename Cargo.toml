@@ -1,0 +1,20 @@
+[package]
+name = "jeffersongoncalves-laravel-rust-whatsapp"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.99"
+description = "WhatsApp messages through the Evolution API for Laravel for Rust, and one-time sign-in codes sent there: hashed in the session, expiring, single use, rate limited"
+license = "MIT"
+repository = "https://github.com/jeffersongoncalves/laravel-rust-whatsapp"
+keywords = ["laravel", "whatsapp", "evolution-api", "otp"]
+
+[lib]
+name = "laravel_rust_whatsapp"
+
+[dependencies]
+getrandom = "0.3"
+laravel-rust = { version = "0.2.0", default-features = false }
+serde_json = "1"
+
+[dev-dependencies]
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
