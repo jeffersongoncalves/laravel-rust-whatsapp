@@ -13,7 +13,7 @@ name = "laravel_rust_whatsapp"
 
 [dependencies]
 getrandom = "0.4"
-laravel-rust = { version = "0.2.0", default-features = false }
+laravel-rust = { version = "0.3.0", default-features = false }
 serde_json = "1"
 
 [dev-dependencies]
